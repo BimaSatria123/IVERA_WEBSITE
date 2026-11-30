@@ -10,7 +10,7 @@
 
 <body class="min-h-screen bg-white text-gray-900">
 
-    <!-- SIDEBAR -->
+    
     <aside class="fixed inset-y-0 left-0 w-56 bg-[#005A9C] text-white flex flex-col">
         <div class="py-6 text-center text-3xl tracking-widest font-serif">IVERA</div>
 
@@ -46,10 +46,10 @@
         </nav>
     </aside>
 
-    <!-- KONTEN -->
+    
     <div class="ml-56 min-h-screen">
 
-        <!-- TOPBAR -->
+        
         <header class="sticky top-0 z-40 h-14 bg-white shadow-md flex items-center justify-end gap-7 px-8 text-sm">
             <span>Selamat datang, <a href="#" class="text-[#005A9C]">Admin</a></span>
             <button type="button" class="text-[#005A9C] hover:opacity-70 transition" aria-label="Notifikasi"><svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 16v-5a6 6 0 1 0-12 0v5l-2 2h16z"/><path d="M10 21h4"/></svg></button>
@@ -59,7 +59,10 @@
 
         <main class="px-8 py-5">
             <div class="flex items-center justify-between">
-                <h1 class="flex items-center gap-3 text-2xl"><svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M18 12v3M21 12v2"/></svg><span>Permission</span></h1>
+                        <h1 class="flex items-center gap-3 text-2xl"><svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M18 12v3M21 12v2"/></svg><span>Permission</span></h1>                    <button type="button" data-modal-open="modal-role"
+                        class="inline-flex items-center gap-2 px-6 py-2 rounded-sm bg-[#005A9C] text-white text-sm shadow-md hover:bg-[#0a6cb8] transition">
+                        <span class="text-lg leading-none">+</span> Tambah Permission
+                    </button>
             </div>
 
                 <div class="mt-6 bg-white rounded-lg shadow overflow-x-auto">
@@ -67,13 +70,13 @@
                         <thead class="bg-gray-100 text-gray-700">
                             <tr>
                         <th class="px-4 py-3 font-semibold">No</th>
-                        <th class="px-4 py-3 font-semibold">Role</th>
-                        <th class="px-4 py-3 font-semibold">Permission</th>
+                        <th class="px-4 py-3 font-semibold">Nama Role</th>
+                        <th class="px-4 py-3 font-semibold">Jumlah User</th>
                         <th class="px-4 py-3 font-semibold">Aksi</th>
                             </tr>
                         </thead>
-                        <!-- Isi tbody dirender dari Backend (PHP) -->
-                        <tbody id="tabel-permission" class="divide-y divide-gray-100">
+                        
+                        <tbody id="tabel-role" class="divide-y divide-gray-100">
                             <tr>
                                 <td colspan="4" class="px-4 py-10 text-center text-gray-400">Belum ada data</td>
                             </tr>
@@ -81,6 +84,27 @@
                     </table>
                 </div>
         </main>
+    </div>
+
+    
+    <div id="modal-role" class="hidden fixed inset-0 z-50 items-center justify-center bg-black/40 backdrop-blur-sm p-4">
+        <div class="w-full max-w-md bg-white rounded-xl shadow-2xl overflow-hidden">
+            <div class="flex items-center justify-between px-5 py-3 bg-[#1B365D] text-white">
+                <h2 class="text-xl font-bold">Tambah Permission</h2>
+                <button type="button" data-modal-close class="text-2xl leading-none hover:text-cyan-200 transition" aria-label="Tutup">&times;</button>
+            </div>
+            <form action="#" method="POST" class="px-5 py-4 space-y-3">
+                <div>
+                    <label for="nama_role" class="block text-sm font-semibold text-gray-900 mb-1">Nama Permission</label>
+                    <input type="text" id="nama_role" name="nama_role" placeholder="Contoh: Kaprodi" required
+                        class="w-full px-3 py-2 rounded-md border border-gray-800 text-sm outline-none focus:border-[#005A9C] focus:ring-2 focus:ring-[#005A9C]/30 transition">
+                </div>
+                <div class="flex items-center justify-end gap-3 pt-2">
+                    <button type="button" data-modal-close class="px-5 py-2 rounded-md border border-[#1B365D] text-[#1B365D] text-sm hover:bg-gray-100 transition">Batal</button>
+                    <button type="submit" class="px-8 py-2 rounded-md bg-[#1B365D] text-white text-sm font-medium hover:bg-[#244a7e] transition">Simpan</button>
+                </div>
+            </form>
+        </div>
     </div>
 
     <script src="../../js/modal.js"></script>
