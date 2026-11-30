@@ -1,9 +1,15 @@
+# Local database configuration
+/Backend/config/database.php
+
+# Environment secrets
 .env
 .env.*
 !.env.example
 
+# Dependencies
 /vendor/
 /node_modules/
 
+# Temporary files
 *.log
 *.tmp
