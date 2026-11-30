@@ -1,6 +1,6 @@
-// Buka/tutup modal lewat atribut data-*
-// Buka  : <button data-modal-open="id-modal">
-// Tutup : <button data-modal-close> atau klik area gelap / tekan Esc
+
+
+
 
 function openModal(id) {
     const modal = document.getElementById(id);
@@ -27,7 +27,6 @@ document.addEventListener("click", function (e) {
         return;
     }
 
-    // klik di luar kotak modal (overlay)
     if (e.target.id && e.target.id.startsWith("modal-")) {
         closeModal(e.target);
     }
