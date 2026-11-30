@@ -9,30 +9,32 @@
 </head>
 
 <body class="relative min-h-screen w-full flex flex-col justify-between p-5 md:p-8 overflow-x-hidden">
+     <img src="../../assets imageweb/background web.jpeg"
+         alt="Background"
+         class="absolute inset-0 w-full h-full object-cover">
 
-
-    <nav class="w-full max-w-6xl mx-auto flex items-center justify-between px-6 py-3 rounded-full bg-[#005A9C]/[100%] border border-white/50 backdrop-blur-md shadow-lg">
-        <div class="font-medium tracking-widest text-white px-2">IVERA</div>
+    <nav class="w-full max-w-6xl mx-auto flex items-center justify-between px-6 py-3 rounded-full bg-white border border-white/50 backdrop-blur-md shadow-lg">
+        <div class="font-medium tracking-widest text-white px-2"><a class="text-[#1EC9FD]/[100%] ">IVERA</a></div>
         
         <div class="flex items-center gap-3">
-            <a href="../Login.html" class="inline-flex items-center gap-2.5 px-3 py-3 rounded-full bg-[#06B6EC]/[26%] hover:bg-[#06B6EC]/[40%]  text-white font-medium shadow-sm transition border border-white/50"> 
-                <img src="../../assets/notifications_24dp_FFF_FILL0_wght400_GRAD0_opsz24.png" alt="notifications" class="w-4 h-4">
+            <a href="../Login.html" class="inline-flex items-center gap-2.5 px-3 py-3 rounded-full bg-[#1EC9FD]/[100%] hover:bg-[#06B6EC]/[40%]  text-white font-medium shadow-sm transition border border-white/50"> 
+                <img src="../../assets imageweb/notifications_24dp_FFF_FILL0_wght400_GRAD0_opsz24.png" alt="notifications" class="w-4 h-4">
             </a>
 
-            <a href="../Login.html" class="inline-flex items-center gap-2.5 px-6 py-2 rounded-full bg-[#06B6EC]/[26%] hover:bg-[#06B6EC]/[40%]  text-white font-medium shadow-sm transition border border-white/50">
-                <img src="../../assets/account_circle_24dp_FFF_FILL0_wght400_GRAD0_opsz24.png" alt="User" class="w-4 h-4"> 
+            <a href="../Login.html" class="inline-flex items-center gap-2.5 px-6 py-2 rounded-full bg-[#1EC9FD]/[100%] hover:bg-[#06B6EC]/[40%]  text-white font-medium shadow-sm transition border border-white/50">
+                <img src="../../assets imageweb/account_circle_24dp_FFF_FILL0_wght400_GRAD0_opsz24.png" alt="User" class="w-4 h-4"> 
                 <span>USER</span>
                 
             </a>
 
-            <a href="../Login.html" class="inline-flex items-center gap-2.5 px-6 py-2 rounded-full bg-[#06B6EC]/[26%] hover:bg-[#06B6EC]/[40%]  text-white font-medium shadow-sm transition border border-white/50">
-                <img src="../../assets/logout.png" alt="logout" class="w-4 h-4"><span class="">Logout</span>
+            <a href="../Login.html" class="inline-flex items-center gap-2.5 px-6 py-2 rounded-full bg-[#1EC9FD]/[100%] hover:bg-[#06B6EC]/[40%]  text-white font-medium shadow-sm transition border border-white/50">
+                <img src="../../assets imageweb/logout.png" alt="logout" class="w-4 h-4"><span class="">Logout</span>
             </a>
         </div>
     </nav>
-    <main class="w-full flex-1 flex flex-wrap items-center justify-center my-auto gap-40">
-    <div class="box-border size-120 border-1 p-4 border-none rounded-xl shadow-lg border-solid">
-        <div class="box-border size-60 w-112 border-1 p-4 border-none rounded-xl shadow-lg border-solid">
+    <main class="w-full flex-1 flex flex-wrap items-center justify-center my-auto gap-40 relative z-10 ">
+    <div class="box-border size-120  p-4  rounded-xl shadow-lg border-solid bg-white">
+        <div class="box-border size-60 w-112 border-1 p-4  rounded-xl shadow-lg border-solid">
             <img>
         </div>
         <div class="px-1">
@@ -50,7 +52,7 @@
         </div>
     </div>
 
-    <div class="box-border size-120 border-1 p-4 border-none rounded-xl shadow-lg border-solid">
+    <div class="box-border size-120  p-4  rounded-xl shadow-lg border-solid relative z-10 bg-white">
         <div class="box-border size-60 w-112 border-1 p-4 border-none rounded-xl shadow-lg border-solid">
             <img>
         </div>
@@ -71,7 +73,7 @@
     </main>
 
     <!-- MODAL: Formulir Peminjaman -->
-    <div id="modal-peminjaman" class="hidden fixed inset-0 z-50 items-center justify-center bg-black/40 backdrop-blur-sm p-4">
+    <div id="modal-peminjaman" class="hidden fixed inset-0 z-50 items-center justify-center bg-black/40 backdrop-blur-sm p-4 relative z-10">
         <div class="w-full max-w-xl bg-white rounded-xl shadow-2xl overflow-hidden">
             <div class="flex items-center justify-between px-5 py-3 bg-[#1B365D] text-white">
                 <h2 class="text-2xl font-bold">Formulir Peminjaman</h2>
