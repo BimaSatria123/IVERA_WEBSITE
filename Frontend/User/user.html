@@ -15,17 +15,17 @@
         <div class="font-medium tracking-widest text-white px-2">IVERA</div>
         
         <div class="flex items-center gap-3">
-            <a href="../Frontend/login.html" class="inline-flex items-center gap-2.5 px-3 py-3 rounded-full bg-[#06B6EC]/[26%] hover:bg-[#06B6EC]/[40%]  text-white font-medium shadow-sm transition border border-white/50"> 
+            <a href="../Login.html" class="inline-flex items-center gap-2.5 px-3 py-3 rounded-full bg-[#06B6EC]/[26%] hover:bg-[#06B6EC]/[40%]  text-white font-medium shadow-sm transition border border-white/50"> 
                 <img src="../../assets/notifications_24dp_FFF_FILL0_wght400_GRAD0_opsz24.png" alt="notifications" class="w-4 h-4">
             </a>
 
-            <a href="../Frontend/login.html" class="inline-flex items-center gap-2.5 px-6 py-2 rounded-full bg-[#06B6EC]/[26%] hover:bg-[#06B6EC]/[40%]  text-white font-medium shadow-sm transition border border-white/50">
+            <a href="../Login.html" class="inline-flex items-center gap-2.5 px-6 py-2 rounded-full bg-[#06B6EC]/[26%] hover:bg-[#06B6EC]/[40%]  text-white font-medium shadow-sm transition border border-white/50">
                 <img src="../../assets/account_circle_24dp_FFF_FILL0_wght400_GRAD0_opsz24.png" alt="User" class="w-4 h-4"> 
                 <span>USER</span>
                 
             </a>
 
-            <a href="../Frontend/login.html" class="inline-flex items-center gap-2.5 px-6 py-2 rounded-full bg-[#06B6EC]/[26%] hover:bg-[#06B6EC]/[40%]  text-white font-medium shadow-sm transition border border-white/50">
+            <a href="../Login.html" class="inline-flex items-center gap-2.5 px-6 py-2 rounded-full bg-[#06B6EC]/[26%] hover:bg-[#06B6EC]/[40%]  text-white font-medium shadow-sm transition border border-white/50">
                 <img src="../../assets/logout.png" alt="logout" class="w-4 h-4"><span class="">Logout</span>
             </a>
         </div>
@@ -39,9 +39,14 @@
             <br>
             <h1>Lab RPL 1</h1>
             <h1 class="text-gray-700">Lorem ipsum dolor sit amet consectetur adipi</h1>
-            <div>
-                <h1></h1>
+            <div class="mt-3 flex items-center gap-2">
+                <span class="px-3 py-0.5 rounded-md bg-gray-200 text-gray-600 text-xs">Kapasitas 30</span>
+                <span class="px-3 py-0.5 rounded-md bg-cyan-100 text-cyan-700 text-xs">Tersedia</span>
             </div>
+            <button type="button" data-modal-open="modal-peminjaman" data-room="lab-rpl-1"
+                class="mt-4 w-full py-2 rounded-lg bg-gray-200 text-gray-700 text-sm hover:bg-[#005A9C] hover:text-white transition">
+                Pinjam Ruangan
+            </button>
         </div>
     </div>
 
@@ -53,11 +58,72 @@
              <br>
             <h1>Lab RPL 1</h1>
             <h1 class="text-gray-700">Lorem ipsum dolor sit amet consectetur adipi</h1>
-            <div>
-                <h1></h1>
+            <div class="mt-3 flex items-center gap-2">
+                <span class="px-3 py-0.5 rounded-md bg-gray-200 text-gray-600 text-xs">Kapasitas 30</span>
+                <span class="px-3 py-0.5 rounded-md bg-cyan-100 text-cyan-700 text-xs">Tersedia</span>
             </div>
+            <button type="button" data-modal-open="modal-peminjaman" data-room="lab-rpl-1"
+                class="mt-4 w-full py-2 rounded-lg bg-gray-200 text-gray-700 text-sm hover:bg-[#005A9C] hover:text-white transition">
+                Pinjam Ruangan
+            </button>
         </div>
     </div>
     </main>
+
+    <!-- MODAL: Formulir Peminjaman -->
+    <div id="modal-peminjaman" class="hidden fixed inset-0 z-50 items-center justify-center bg-black/40 backdrop-blur-sm p-4">
+        <div class="w-full max-w-xl bg-white rounded-xl shadow-2xl overflow-hidden">
+            <div class="flex items-center justify-between px-5 py-3 bg-[#1B365D] text-white">
+                <h2 class="text-2xl font-bold">Formulir Peminjaman</h2>
+                <button type="button" data-modal-close class="text-3xl leading-none hover:text-cyan-200 transition" aria-label="Tutup">&times;</button>
+            </div>
+
+            <form action="#" method="POST" class="px-5 py-4 space-y-4">
+                <input type="hidden" name="ruangan" id="input-ruangan">
+
+                <div>
+                    <label for="nama_peminjam" class="block text-sm font-semibold mb-1">Nama Peminjam</label>
+                    <input type="text" id="nama_peminjam" name="nama_peminjam" required
+                        class="w-full px-3 py-2 rounded-lg border border-gray-800 text-sm outline-none focus:border-[#005A9C] focus:ring-2 focus:ring-[#005A9C]/30 transition">
+                </div>
+
+                <div class="flex flex-wrap gap-6">
+                    <div class="flex-1 min-w-40">
+                        <label for="tanggal" class="block text-sm font-semibold mb-1">Tanggal Dipinjam</label>
+                        <input type="date" id="tanggal" name="tanggal" required
+                            class="w-full px-3 py-2 rounded-lg border border-gray-800 text-sm outline-none focus:border-[#005A9C] focus:ring-2 focus:ring-[#005A9C]/30 transition">
+                    </div>
+                    <div class="flex-1 min-w-40">
+                        <label for="jam" class="block text-sm font-semibold mb-1">JAM</label>
+                        <input type="time" id="jam" name="jam" required
+                            class="w-full px-3 py-2 rounded-lg border border-gray-800 text-sm outline-none focus:border-[#005A9C] focus:ring-2 focus:ring-[#005A9C]/30 transition">
+                    </div>
+                </div>
+
+                <div>
+                    <label for="alasan" class="block text-sm font-semibold mb-1">Alasan Peminjaman</label>
+                    <input type="text" id="alasan" name="alasan" required
+                        class="w-full px-3 py-2 rounded-lg border border-gray-800 text-sm outline-none focus:border-[#005A9C] focus:ring-2 focus:ring-[#005A9C]/30 transition">
+                </div>
+
+                <div class="flex items-center justify-end gap-4 pt-1">
+                    <button type="button" data-modal-close
+                        class="px-6 py-2 rounded-md border border-[#1B365D] text-[#1B365D] text-sm hover:bg-gray-100 transition">Batal</button>
+                    <button type="submit"
+                        class="px-16 py-2 rounded-md bg-[#1B365D] text-white text-sm font-medium hover:bg-[#244a7e] transition">Kirim</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="../../js/modal.js"></script>
+    <script>
+        // isi hidden input dengan ruangan yang dipilih
+        document.querySelectorAll("[data-room]").forEach(function (btn) {
+            btn.addEventListener("click", function () {
+                document.getElementById("input-ruangan").value = btn.dataset.room;
+            });
+        });
+    </script>
 </body>
 </html>
